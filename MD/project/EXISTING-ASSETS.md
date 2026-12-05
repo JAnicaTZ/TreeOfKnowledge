@@ -15,9 +15,9 @@ The project has a `pom.xml` that targets Java 21. The checked-in tree includes s
 
 ## Independent and supporting material
 
-The repository includes written collaborator review, collaboration records, a propositional use case, test-result notes, screenshots, and independent collaborator materials. These materials are not separate runtime modules and do not establish native integration. Their location and scope are listed in the [documentation index](docs/INDEX.md).
+The repository includes written collaborator review, collaboration records, a propositional use case, test-result notes, screenshots, and independent collaborator materials. These materials are not separate runtime modules and do not establish native integration. Their location and scope are listed in the [documentation index](../../docs/INDEX.md).
 
-The Drew Phillips / SignalLink Protocol LLC review package is preserved as [SignalLink_TREE_Review_2026-10-26.zip](docs/reviews/SignalLink_TREE_Review_2026-10-26.zip), with a [review guide](docs/reviews/README.md) and an extracted [REVIEW_REPORT.md](docs/reviews/signallink/2026-10-26/REVIEW_REPORT.md). Its report is SignalLink material, not source or a native component of the TREE Java implementation.
+The Drew Phillips / SignalLink Protocol LLC review package is preserved as [SignalLink_TREE_Review_2026-10-26.zip](../../docs/reviews/SignalLink_TREE_Review_2026-10-26.zip), with a [review guide](../../docs/reviews/README.md) and an extracted [REVIEW_REPORT.md](../../docs/reviews/signallink/2026-10-26/REVIEW_REPORT.md). Its report is SignalLink material, not source or a native component of the TREE Java implementation.
 
 ## Proposed, not integrated
 
@@ -26,7 +26,7 @@ The OMNIX, Fidacy, and SignalLink discussions describe responsibility boundaries
 
 ## Origin and reuse
 
-- [Origin record](docs/ORIGIN-2002.txt)
-- [License](docs/LICENCE.txt)
+- [Origin record](../../docs/ORIGIN-2002.txt)
+- [License](../../docs/LICENCE.txt)
 
 Preserve the original source, author attribution, and license. Consult the license before reuse or redistribution.

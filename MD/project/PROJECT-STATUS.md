@@ -245,7 +245,7 @@ Constructive technical participation is welcome through:
 
 Please read:
 
-- "3 + 1 Design Principles for Collaborators" (COLLABORATION-PRINCIPLES.md)
+- "3 + 1 Design Principles for Collaborators" (../collaboration/COLLABORATION-PRINCIPLES.md)
 
 Participation is voluntary. A conversation, reaction, profile connection or group membership does not create a formal role or obligation.
 

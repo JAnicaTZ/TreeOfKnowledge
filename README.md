@@ -20,11 +20,11 @@ The propositional packages build formula trees and include parsing, normal-form 
 
 ### Independent collaborator material
 
-The repository also preserves written reviews, use-case material, and a recorded use-case result. These are separate documents and evidence, not modules or integrations in the TREE Java runtime. See [the use case](docs/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md) and [the technical review](SANAAN-TECHNICAL-REVIEW.md).
+The repository also preserves written reviews, use-case material, and a recorded use-case result. These are separate documents and evidence, not modules or integrations in the TREE Java runtime. See [the use case](docs/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md) and [the technical review](MD/collaboration/SANAAN-TECHNICAL-REVIEW.md).
 
 ### Proposed integrations
 
-Documents discussing OMNIX, Fidacy, or SignalLink describe proposed boundaries or synthetic examples only. This repository does not establish a native runtime integration, partnership, endorsement, or production deployment. See the [proposed TREE–OMNIX boundary clarification](docs/TREE-OMNIX-BOUNDARY-CLARIFICATION.md) and [project status](PROJECT-STATUS.md).
+Documents discussing OMNIX, Fidacy, or SignalLink describe proposed boundaries or synthetic examples only. This repository does not establish a native runtime integration, partnership, endorsement, or production deployment. See the [proposed TREE–OMNIX boundary clarification](docs/TREE-OMNIX-BOUNDARY-CLARIFICATION.md) and [project status](MD/project/PROJECT-STATUS.md).
 
 ## Requirements
 
@@ -83,9 +83,9 @@ De Morgan comparison (two equivalent formulas, not one expression to copy into t
 - Original formula: `¬(P ∧ Q)`
 - Transformed formula: `¬P ∨ ¬Q`
 
-The minimization code currently defines the propositional variables `P`, `Q`, `R`, and `S`. This is a current implementation limit, not a claim that the logic itself is limited to four propositions. See the [development roadmap](DEVELOPMENT-ROADMAP.md) for planned work and evidence status.
+The minimization code currently defines the propositional variables `P`, `Q`, `R`, and `S`. This is a current implementation limit, not a claim that the logic itself is limited to four propositions. See the [development roadmap](MD/development/DEVELOPMENT-ROADMAP.md) for planned work and evidence status.
 
-For orientation, see [the propositional quick start](PROPOSITIONAL-QUICK-START.md).
+For orientation, see [the propositional quick start](MD/development/PROPOSITIONAL-QUICK-START.md).
 
 ## Known limitations and evidence boundaries
 
@@ -98,15 +98,16 @@ For orientation, see [the propositional quick start](PROPOSITIONAL-QUICK-START.m
 
 ## Repository guide
 
-- [Documentation index](docs/INDEX.md) — curated entry points and evidence boundaries.
-- [Project status](PROJECT-STATUS.md) — current project and collaboration context.
-- [Existing assets](EXISTING-ASSETS.md) — inventory of checked-in software and material.
-- [Development roadmap](DEVELOPMENT-ROADMAP.md) — prioritized technical work, with confirmed and unconfirmed items separated.
-- [Contributing](CONTRIBUTING.md) — how to report and propose changes.
+- [Complete documentation index](MD/README.md) — topical catalog of project documentation, including files under `docs/`.
+- [Documentation index](docs/INDEX.md) — project scope and evidence boundaries.
+- [Project status](MD/project/PROJECT-STATUS.md) — current project and collaboration context.
+- [Existing assets](MD/project/EXISTING-ASSETS.md) — inventory of checked-in software and material.
+- [Development roadmap](MD/development/DEVELOPMENT-ROADMAP.md) — prioritized technical work, with confirmed and unconfirmed items separated.
+- [Contributing](CONTRIBUTING.md) — short entry point to the full guide.
 - [Origin](docs/ORIGIN-2002.txt) and [licensing notice](docs/LICENCE.txt) — preserve and read before reuse or redistribution.
 - `java/` — Java source; `screenshots/` — application screenshots.
 - `AllSourceCode4UPloadToAI-TreeOfKnowledge-1.0.0.zip` — source bundle supplied with the repository.
 
 ## Contributing
 
-Focused documentation corrections, reproducible bug reports, and bounded code proposals are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [documentation index](docs/INDEX.md) first. Use the repository’s GitHub Issue templates for bug reports and feature suggestions. Keep proposed architecture distinct from implemented TREE behavior, and preserve the license, original source, and attribution.
+Focused documentation corrections, reproducible bug reports, and bounded code proposals are welcome. Read the [full contribution guide](MD/collaboration/CONTRIBUTING.md) and the [documentation index](MD/README.md) first. Use the repository’s GitHub Issue templates for bug reports and feature suggestions. Keep proposed architecture distinct from implemented TREE behavior, and preserve the license, original source, and attribution.
