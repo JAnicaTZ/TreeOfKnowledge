@@ -8,4 +8,4 @@ Start here for the current project status and evidence boundaries. Files outside
 - [Use Case 01](docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md) — bounded formula example and inference limits.
 - [Contribution guidelines](../CONTRIBUTING.md) — how to submit changes.
 
-The proposed TREE–OMNIX authority-boundary note is under review in [PR #2](https://github.com/JAnicaTZ/TreeOfKnowledge/pull/2); it is not yet part of `main`.
+The proposed [TREE–OMNIX boundary clarification](TREE-OMNIX-BOUNDARY-CLARIFICATION.md) was merged through [PR #2](https://github.com/JAnicaTZ/TreeOfKnowledge/pull/2) and remains a proposed architecture, not a claim of native integration.
