@@ -33,11 +33,15 @@ This is the main, topic-organized index for Tree of Knowledge documentation. The
 - [Extracted SignalLink review report](reviews/signallink/2026-10-26/REVIEW_REPORT.md)
 - [Original SignalLink review ZIP](reviews/SignalLink_TREE_Review_2026-10-26.zip)
 
-## Origin, source, and records
+## Original TREE materials
+
+Start here to explore TREE’s origins, licensing terms, Java source, application screenshots, and the preserved source bundle.
+
+The origin record dates the project to 2002–2004 and describes the original source as preserved from 2004. It does not date the repository’s screenshots or source bundle; those are linked as present repository materials, not represented as unchanged artifacts from 2002–2004. Development proposals and separately attributed collaborator materials are documented in their sections above.
 
 - [Project origin (2002)](ORIGIN-2002.txt)
 - [Project license](LICENCE.txt)
-- [Root Java source](../java/)
+- [Java source](../java/)
 - [Application screenshots](../screenshots/)
 - [Complete source bundle](../AllSourceCode4UPloadToAI-TreeOfKnowledge-1.0.0.zip)
 
