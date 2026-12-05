@@ -2,6 +2,10 @@
 
 Tree of Knowledge is an inspectable Java logic project for education and experimentation. Its original logic-tree work was developed by JAnica Tesla Zrinski as part of a university diploma project at PMF Zagreb (2002–2004). This repository preserves the author’s source, attribution, origin material, and licensing notice.
 
+## Official website
+
+**[TreeOfKnowledge.eu](https://TreeOfKnowledge.eu)** is maintained separately as a static website. This repository contains the Java source, not the website project.
+
 ## What is in this repository
 
 ### Existing TREE software
@@ -72,13 +76,14 @@ These are desktop GUI applications, not command-line formula evaluators. A graph
 
 ## Small propositional example
 
-The shared propositional notation includes negation (`¬`), conjunction (`∧`), disjunction (`∨`), implication (`→`), and equivalence (`↔`) in the parser. For example:
+The parser’s active operator set in `UIStrings.java` includes negation (`¬`), conjunction (`∧`), disjunction (`∨`), implication (`⇒`), and equivalence (`⇔`). The alternate arrow glyphs `→` and `↔` appear only in comments and are not listed as active parser operators. XOR is not listed as a native operator.
 
-```text
-¬(P ∧ Q)  ≡  ¬P ∨ ¬Q
-```
+De Morgan comparison (two equivalent formulas, not one expression to copy into the calculator):
 
-The minimization code currently defines the propositional variables `P`, `Q`, `R`, and `S`. This is a current implementation limit, not a claim that the logic itself is limited to four propositions. XOR is not listed as a native operator. See the [development roadmap](DEVELOPMENT-ROADMAP.md) for planned work and evidence status.
+- Original formula: `¬(P ∧ Q)`
+- Transformed formula: `¬P ∨ ¬Q`
+
+The minimization code currently defines the propositional variables `P`, `Q`, `R`, and `S`. This is a current implementation limit, not a claim that the logic itself is limited to four propositions. See the [development roadmap](DEVELOPMENT-ROADMAP.md) for planned work and evidence status.
 
 For orientation, see [the propositional quick start](PROPOSITIONAL-QUICK-START.md).
 
