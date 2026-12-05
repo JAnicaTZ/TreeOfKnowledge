@@ -1,21 +1,20 @@
-# Review archive location
+# Review archive
 
-The archive named `SignalLink_TREE_Review_2026-10-26.zip` has not been supplied to this repository. If it becomes available, its intended location is:
+The original archive is available in this repository as:
 
-```text
-docs/reviews/SignalLink_TREE_Review_2026-10-26.zip
-```
+- [Download `SignalLink_TREE_Review_2026-10-26.zip`](SignalLink_TREE_Review_2026-10-26.zip)
+- SHA-256: `7320bad2d01325a77996e22e7052e2f29c05925c2cfb4379210b10fec13c4634`
 
-This note records the intended location only. The ZIP archive and the report inside it have not been added to this repository. The summary below reports a review performed outside this repository; it does not make the archive or report available here. If received, preserve the original file and record its source and checksum separately.
+The ZIP is preserved unchanged. The report remains inside the ZIP and is not added as a separate repository file. The summary below distinguishes independent archive verification from claims recorded in that report.
 
 # Package review summary
 
 The described package is `SignalLink_TREE_Review_2026-10-26.zip`, containing material for SignalLink v1.3.6.
 
-- An assistant reviewed the report inside the ZIP reviewed outside this repository and checked all 79 items in the external SHA-256 manifest; all 79 hashes correspond.
-- The report inside the ZIP records 75 basic tests and 3 additional tests as successful. The assistant did not rerun the full test procedure.
+- Independently verified: the assistant checked all 79 items in the external SHA-256 manifest against the package contents; all 79 hashes correspond.
+- Reported in the report inside the ZIP: 75 basic tests and 3 additional tests were successful. The assistant did not rerun the full test procedure.
 - The demonstration covers revocation of an authorization, issuance of a new authorization, and rejection or prevention of replay of old permissions.
 - The protected effect is a SQLite record. The demonstration results are local and synthetic.
 - The package does not demonstrate production readiness or a native integration with TREE.
 
-This package review summary is retained as a report description only. The ZIP file itself and the report inside it have not been added to the repository, and no download link is provided until the file is actually available here. The summary must not be interpreted as an independent rerun or as evidence beyond the report inside the ZIP reviewed outside this repository.
+This package review summary is retained as a report description plus a separate manifest-verification result. The test counts and demonstration description above remain claims recorded in the report inside the ZIP; they were not independently rerun. The package does not provide evidence for production readiness or native TREE integration.
