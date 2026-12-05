@@ -42,6 +42,29 @@ Please:
 
 If an Issue already exists, reference it in the Pull Request.
 
+For a new report or proposal, start with the repository’s GitHub Issue templates:
+
+* **Bug report** — include the exact formula or input, steps to reproduce, expected and actual behavior, Java version, and operating system. Include a stack trace where available.
+* **Feature suggestion** — describe the problem or use case, the proposed behavior, and relevant alternatives or evidence.
+
+Do not include credentials, private information, or confidential material in an Issue.
+
+---
+
+## Local Development Check
+
+The source targets Java 21. From the repository root, compile all Java files with the JDK:
+
+```powershell
+$sources = Get-ChildItem .\java -Recurse -Filter *.java |
+    ForEach-Object { '"{0}"' -f $_.FullName.Replace('\', '/') }
+$sources | Set-Content -Encoding ascii .\sources.txt
+javac -d .\out '@sources.txt'
+Remove-Item .\sources.txt
+```
+
+The repository currently has no dedicated automated test suite. For a Java change, include the exact inputs and expected results you checked; do not describe compilation alone as a behavioral test. The [development roadmap](DEVELOPMENT-ROADMAP.md) tracks known limits and unconfirmed reports.
+
 ---
 
 ## 3. Keep Changes Bounded
