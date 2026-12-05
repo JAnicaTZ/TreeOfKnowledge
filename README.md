@@ -2,6 +2,12 @@
 
 Tree of Knowledge is an inspectable Java logic project for education and experimentation. Its original logic-tree work was developed by JAnica Tesla Zrinski as part of a university diploma project at PMF Zagreb (2002–2004). This repository preserves the author’s source, attribution, origin material, and licensing notice.
 
+## 📚 Explore the documentation
+
+[**Open the complete documentation index →**](MD/README.md)
+
+Browse project information, development plans, collaboration materials, use cases, and review packages.
+
 ## Official website
 
 **[TreeOfKnowledge.eu](https://TreeOfKnowledge.eu)** is maintained separately as a static website. This repository contains the Java source, not the website project.
@@ -98,7 +104,6 @@ For orientation, see [the propositional quick start](MD/development/PROPOSITIONA
 
 ## Repository guide
 
-- [Complete documentation index](MD/README.md) — topical catalog of project documentation, including files under `docs/`.
 - [Documentation index](docs/INDEX.md) — project scope and evidence boundaries.
 - [Project status](MD/project/PROJECT-STATUS.md) — current project and collaboration context.
 - [Existing assets](MD/project/EXISTING-ASSETS.md) — inventory of checked-in software and material.
@@ -110,4 +115,4 @@ For orientation, see [the propositional quick start](MD/development/PROPOSITIONA
 
 ## Contributing
 
-Focused documentation corrections, reproducible bug reports, and bounded code proposals are welcome. Read the [full contribution guide](MD/collaboration/CONTRIBUTING.md) and the [documentation index](MD/README.md) first. Use the repository’s GitHub Issue templates for bug reports and feature suggestions. Keep proposed architecture distinct from implemented TREE behavior, and preserve the license, original source, and attribution.
+Focused documentation corrections, reproducible bug reports, and bounded code proposals are welcome. Read the [full contribution guide](MD/collaboration/CONTRIBUTING.md) first. Use the repository’s GitHub Issue templates for bug reports and feature suggestions. Keep proposed architecture distinct from implemented TREE behavior, and preserve the license, original source, and attribution.
