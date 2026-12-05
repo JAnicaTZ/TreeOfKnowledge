@@ -1,12 +1,8 @@
 # Tree of Knowledge (TREE)
 
-Tree of Knowledge is an inspectable Java logic project for education and experimentation. Its original logic-tree work was developed by JAnica Tesla Zrinski as part of a university diploma project at PMF Zagreb (2002–2004). This repository preserves the author’s source, attribution, origin material, and licensing notice.
+**Small codebase. Deep logical roots. 🌳**
 
-## 📚 Explore the documentation
-
-[**Open the complete documentation index →**](MD/README.md)
-
-Browse project information, development plans, collaboration materials, use cases, and review packages.
+Originally developed in 2002–2004, Tree of Knowledge makes logical transformations visible through Java calculators and visual trees. Its strength is inspectability: readers can follow how a formula changes, rather than seeing only a final result. Explore the source, examples, documented limitations, and separately attributed collaborator materials through the [documentation index](docs/README.md).
 
 ## Official website
 
@@ -26,11 +22,11 @@ The propositional packages build formula trees and include parsing, normal-form 
 
 ### Independent collaborator material
 
-The repository also preserves written reviews, use-case material, and a recorded use-case result. These are separate documents and evidence, not modules or integrations in the TREE Java runtime. See [the use case](docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md) and [the technical review](MD/collaboration/SANAAN-TECHNICAL-REVIEW.md).
+The repository also preserves written reviews, use-case material, and a recorded use-case result. These are separate documents and evidence, not modules or integrations in the TREE Java runtime. See [the use case](docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md) and [the technical review](docs/collaboration/SANAAN-TECHNICAL-REVIEW.md).
 
 ### Proposed integrations
 
-Documents discussing OMNIX, Fidacy, or SignalLink describe proposed boundaries or synthetic examples only. This repository does not establish a native runtime integration, partnership, endorsement, or production deployment. See the [proposed TREE–OMNIX boundary clarification](docs/TREE-OMNIX-BOUNDARY-CLARIFICATION.md) and [project status](MD/project/PROJECT-STATUS.md).
+Documents discussing OMNIX, Fidacy, or SignalLink describe proposed boundaries or synthetic examples only. This repository does not establish a native runtime integration, partnership, endorsement, or production deployment. See the [proposed TREE–OMNIX boundary clarification](docs/TREE-OMNIX-BOUNDARY-CLARIFICATION.md) and [project status](docs/project/PROJECT-STATUS.md).
 
 ## Requirements
 
@@ -89,9 +85,9 @@ De Morgan comparison (two equivalent formulas, not one expression to copy into t
 - Original formula: `¬(P ∧ Q)`
 - Transformed formula: `¬P ∨ ¬Q`
 
-The minimization code currently defines the propositional variables `P`, `Q`, `R`, and `S`. This is a current implementation limit, not a claim that the logic itself is limited to four propositions. See the [development roadmap](MD/development/DEVELOPMENT-ROADMAP.md) for planned work and evidence status.
+The minimization code currently defines the propositional variables `P`, `Q`, `R`, and `S`. This is a current implementation limit, not a claim that the logic itself is limited to four propositions. See the [development roadmap](docs/development/DEVELOPMENT-ROADMAP.md) for planned work and evidence status.
 
-For orientation, see [the propositional quick start](MD/development/PROPOSITIONAL-QUICK-START.md).
+For orientation, see [the propositional quick start](docs/development/PROPOSITIONAL-QUICK-START.md).
 
 ## Known limitations and evidence boundaries
 
@@ -105,9 +101,9 @@ For orientation, see [the propositional quick start](MD/development/PROPOSITIONA
 ## Repository guide
 
 - [Documentation index](docs/INDEX.md) — project scope and evidence boundaries.
-- [Project status](MD/project/PROJECT-STATUS.md) — current project and collaboration context.
-- [Existing assets](MD/project/EXISTING-ASSETS.md) — inventory of checked-in software and material.
-- [Development roadmap](MD/development/DEVELOPMENT-ROADMAP.md) — prioritized technical work, with confirmed and unconfirmed items separated.
+- [Project status](docs/project/PROJECT-STATUS.md) — current project and collaboration context.
+- [Existing assets](docs/project/EXISTING-ASSETS.md) — inventory of checked-in software and material.
+- [Development roadmap](docs/development/DEVELOPMENT-ROADMAP.md) — prioritized technical work, with confirmed and unconfirmed items separated.
 - [Contributing](.github/CONTRIBUTING.md) — short entry point to the full guide.
 - [Origin](docs/ORIGIN-2002.txt) and [licensing notice](docs/LICENCE.txt) — preserve and read before reuse or redistribution.
 - `java/` — Java source; `screenshots/` — application screenshots.
@@ -115,4 +111,4 @@ For orientation, see [the propositional quick start](MD/development/PROPOSITIONA
 
 ## Contributing
 
-Focused documentation corrections, reproducible bug reports, and bounded code proposals are welcome. Read the [full contribution guide](MD/collaboration/CONTRIBUTING.md) first. Use the repository’s GitHub Issue templates for bug reports and feature suggestions. Keep proposed architecture distinct from implemented TREE behavior, and preserve the license, original source, and attribution.
+Focused documentation corrections, reproducible bug reports, and bounded code proposals are welcome. Read the [full contribution guide](docs/collaboration/CONTRIBUTING.md) first. Use the repository’s GitHub Issue templates for bug reports and feature suggestions. Keep proposed architecture distinct from implemented TREE behavior, and preserve the license, original source, and attribution.
