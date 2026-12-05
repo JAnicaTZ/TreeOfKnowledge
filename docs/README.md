@@ -28,7 +28,7 @@ This is the main, topic-organized index for Tree of Knowledge documentation. The
 
 ## Architecture and independent reviews
 
-- [TREE–OMNIX boundary clarification](TREE-OMNIX-BOUNDARY-CLARIFICATION.md) — proposed architecture, not a native integration.
+- [TREE–OMNIX boundary clarification](development/TREE-OMNIX-BOUNDARY-CLARIFICATION.md) — proposed architecture, not a native integration.
 - [SignalLink package guide](reviews/README.md)
 - [Extracted SignalLink review report](reviews/signallink/2026-10-26/REVIEW_REPORT.md)
 - [Original SignalLink review ZIP](reviews/SignalLink_TREE_Review_2026-10-26.zip)

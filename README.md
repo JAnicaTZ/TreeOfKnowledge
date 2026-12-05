@@ -28,7 +28,7 @@ The repository also preserves written reviews, use-case material, and a recorded
 
 ### Proposed integrations
 
-Documents discussing OMNIX, Fidacy, or SignalLink describe proposed boundaries or synthetic examples only. This repository does not establish a native runtime integration, partnership, endorsement, or production deployment. See the [proposed TREE–OMNIX boundary clarification](docs/TREE-OMNIX-BOUNDARY-CLARIFICATION.md) and [project status](docs/project/PROJECT-STATUS.md).
+Documents discussing OMNIX, Fidacy, or SignalLink describe proposed boundaries or synthetic examples only. This repository does not establish a native runtime integration, partnership, endorsement, or production deployment. See the [proposed TREE–OMNIX boundary clarification](docs/development/TREE-OMNIX-BOUNDARY-CLARIFICATION.md) and [project status](docs/project/PROJECT-STATUS.md).
 
 ## Requirements
 
