@@ -259,7 +259,7 @@ please consider informing them about our mission and inviting them to inspect TR
 
 The recommended starting point is:
 
-"🌳 TREE Handbook — Essential Summary" (https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/MD/project/TREE-HANDBOOK-SUMMARY.md)
+"🌳 TREE Handbook — Essential Summary" (https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/docs/project/TREE-HANDBOOK-SUMMARY.md)
 
 We are not asking anyone to endorse claims they have not verified.
 

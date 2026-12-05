@@ -14,7 +14,7 @@ It provides:
 
 Canonical Link to This Index
 
-https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/MD/project/TREE-HANDBOOK-SUMMARY.md
+https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/docs/project/TREE-HANDBOOK-SUMMARY.md
 
 A human reader may follow the documents in the order listed below.
 
@@ -70,11 +70,11 @@ Purpose: Begin with the smallest and clearest representation of TREE’s recursi
 
 Human-readable GitHub page:
 
-https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/MD/development/PROPOSITIONAL-QUICK-START.md
+https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/development/PROPOSITIONAL-QUICK-START.md
 
 Direct raw document for AI processing:
 
-https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/MD/development/PROPOSITIONAL-QUICK-START.md
+https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/docs/development/PROPOSITIONAL-QUICK-START.md
 
 The principal conceptual sequence is:
 
@@ -96,11 +96,11 @@ Purpose: Understand the founder’s present responsibilities, collaboration prin
 
 Human-readable GitHub page:
 
-https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/MD/collaboration/MISLI-SVATKO-DA-JE-MENI-LAKO.md
+https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/collaboration/MISLI-SVATKO-DA-JE-MENI-LAKO.md
 
 Direct raw document for AI processing:
 
-https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/MD/collaboration/MISLI-SVATKO-DA-JE-MENI-LAKO.md
+https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/docs/collaboration/MISLI-SVATKO-DA-JE-MENI-LAKO.md
 
 This document intentionally combines serious organizational responsibilities with informal MacroHARD™ humor.
 
@@ -219,7 +219,7 @@ Purpose: Preserve a curated record of important project decisions, contributions
 
 Human-readable GitHub page:
 
-https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/MD/collaboration/TREE-GROUP-CHRONICLE.md
+https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/collaboration/TREE-GROUP-CHRONICLE.md
 
 Direct raw document for AI processing:
 
@@ -301,16 +301,16 @@ Do not infer authority, licensing rights, ownership or compensation from technic
 
 When this document is provided to an AI system, use the following instructions:
 
-1. Read `MD/project/TREE-HANDBOOK-SUMMARY.md` first.
+1. Read `docs/project/TREE-HANDBOOK-SUMMARY.md` first.
 
 2. Then retrieve and examine the linked documents in this order:
 
    - `README.md`
    - `docs/ORIGIN-2002.txt`
-   - `MD/development/PROPOSITIONAL-QUICK-START.md`
-   - `MD/collaboration/MISLI-SVATKO-DA-JE-MENI-LAKO.md`
+   - `docs/development/PROPOSITIONAL-QUICK-START.md`
+   - `docs/collaboration/MISLI-SVATKO-DA-JE-MENI-LAKO.md`
    - `docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md`
-   - `MD/collaboration/TREE-GROUP-CHRONICLE.md` — supplementary context only
+   - `docs/collaboration/TREE-GROUP-CHRONICLE.md` — supplementary context only
 
 3. After reading the documentation, inspect the linked source-code packages in this order:
 

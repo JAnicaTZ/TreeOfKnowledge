@@ -119,7 +119,7 @@ The execution was documented by an external collaborator using Debian 12 and Tem
 
 The published [Use Case 01](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md) documents the truth table for the formula: it is true in 15 of 16 assignments and false only when `A`, `B` and `C` are true and `D` is false. This is a property of the formula under all equally counted truth assignments. It does not verify the real-world propositions assigned to those variables or independently validate TREE’s implementation.
 
-Separately, the project status document links to a SignalLink working set describing a **SYNTHETIC / DEMO ONLY** test and mutation check ([project status and boundary](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/MD/project/PROJECT-STATUS.md); [SignalLink working set](https://github.com/Drewbiee123/Signallink-AI/blob/collaboration-living-docs-2026-09-16/docs/collaboration/README.md)). That description states the test did not invoke the native TREE, OMNIX or Fidacy runtimes and did not demonstrate production interoperability. The digest/mutation result concerns whether a changed record is detected; it does not prove the record’s substantive truth, external causation or authorization.
+Separately, the project status document links to a SignalLink working set describing a **SYNTHETIC / DEMO ONLY** test and mutation check ([project status and boundary](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/project/PROJECT-STATUS.md); [SignalLink working set](https://github.com/Drewbiee123/Signallink-AI/blob/collaboration-living-docs-2026-09-16/docs/collaboration/README.md)). That description states the test did not invoke the native TREE, OMNIX or Fidacy runtimes and did not demonstrate production interoperability. The digest/mutation result concerns whether a changed record is detected; it does not prove the record’s substantive truth, external causation or authorization.
 
 ### 4.4 Emerging complementary architecture
 
@@ -136,7 +136,7 @@ The proposed flow is:
 
 `Propose → Reason → Determine Admissibility → Authorize or Deny → Execute or Remain Closed → Anchor → Verify`
 
-This is a proposed architecture, not a completed integration. The described end-to-end test uses synthetic records and does not invoke native TREE, OMNIX or Fidacy runtimes. Proposed interface fields must not be described as current TREE capabilities until each is mapped to existing implementation and verified. See the [current project-status note](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/MD/project/PROJECT-STATUS.md).
+This is a proposed architecture, not a completed integration. The described end-to-end test uses synthetic records and does not invoke native TREE, OMNIX or Fidacy runtimes. Proposed interface fields must not be described as current TREE capabilities until each is mapped to existing implementation and verified. See the [current project-status note](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/project/PROJECT-STATUS.md).
 
 ### 4.5 Experimental third-party application
 
@@ -373,7 +373,7 @@ Suitable support could fund:
 | Current source and releases | Publicly available | Record licences and hashes by release. |
 | Baseline external execution | Documented for one scenario; report notes UI defects | [Test report](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/use-cases/test-results/USE-CASE-01/2026-09-22-SEBASTIAN-OGEYINGBO.md); package environment, inputs and output. |
 | Formula truth-table result | Documented for one formula; does not verify input facts or TREE implementation | [Use Case 01](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md); preserve exact artifact and limitations. |
-| SignalLink provenance demo | Synthetic; no native multi-system runtime integration | [Project status](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/MD/project/PROJECT-STATUS.md) and linked working set; label every related artifact **SYNTHETIC / DEMO ONLY**. |
+| SignalLink provenance demo | Synthetic; no native multi-system runtime integration | [Project status](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/project/PROJECT-STATUS.md) and linked working set; label every related artifact **SYNTHETIC / DEMO ONLY**. |
 | TREE–OMNIX boundary | Proposed and conceptually defined | Map proposed fields to implemented capabilities; freeze a minimum schema only after review. |
 | Contributor rights | Incomplete | Create ledger and written terms. |
 | Independent experimental application | Available | Clarify dependency, attribution and validation status. |
@@ -437,7 +437,7 @@ This is a preliminary public planning assessment, not legal, financial, investme
 
 - Website: [https://TreeOfKnowledge.eu](https://TreeOfKnowledge.eu)
 - Repository: [https://github.com/JAnicaTZ/TreeOfKnowledge](https://github.com/JAnicaTZ/TreeOfKnowledge)
-- AI-friendly project summary: [TREE-HANDBOOK-SUMMARY.md](https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/MD/project/TREE-HANDBOOK-SUMMARY.md)
+- AI-friendly project summary: [TREE-HANDBOOK-SUMMARY.md](https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/docs/project/TREE-HANDBOOK-SUMMARY.md)
 
 **Project originator:** Ana Kovačević (JAnicaTZ)  
 **Revision note:** v0.2 clarifies evidence boundaries, adds links to the baseline artifacts and revises the probability language.
