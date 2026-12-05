@@ -9,7 +9,7 @@ Start here for the project’s current scope and evidence boundaries. Source cod
 - [Project status](../MD/project/PROJECT-STATUS.md) — project and collaboration context.
 - [Existing assets](../MD/project/EXISTING-ASSETS.md) — what is actually checked in.
 - [Development roadmap](../MD/development/DEVELOPMENT-ROADMAP.md) — confirmed observations and planned or unconfirmed work.
-- [Contributing](../CONTRIBUTING.md) — contribution entry point.
+- [Contributing](../.github/CONTRIBUTING.md) — contribution entry point.
 - [TREE handbook summary](../MD/project/TREE-HANDBOOK-SUMMARY.md) — longer reading guide.
 
 ## Existing TREE software and project records
