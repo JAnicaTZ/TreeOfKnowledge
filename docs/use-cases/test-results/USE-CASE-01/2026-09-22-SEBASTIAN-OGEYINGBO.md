@@ -27,7 +27,7 @@ Eexecutable filename and command:
  Command: java -jar TreeOfKnowledge-1.0.0-propMinimization.jar
 
 Screenshots or evidence links:
-https://github.com/JAnicaTZ/TreeOfKnowledge/tree/main/docs/docs/use-cases/evidence/sebastian-result-01.png
+https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/use-cases/test-results/USE-CASE-01/evidence/sebastian-result-01.png
 
 Repeatability status: Repeatable.
 

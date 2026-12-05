@@ -113,11 +113,11 @@ TREE transformed it to:
 
 `¬A ∨ ¬B ∨ ¬C ∨ D`
 
-The execution was documented by an external collaborator using Debian 12 and Temurin OpenJDK 21.0.6 ([test report](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/docs/use-cases/test-results/USE-CASE-01/2026-09-22-SEBASTIAN-OGEYINGBO.md); [screenshot](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/docs/use-cases/evidence/sebastian-result-01.png)). This supports external execution of this particular scenario. The report also records Clear-button and Backspace issues; one scenario does not establish broad reliability, security or production readiness.
+The execution was documented by an external collaborator using Debian 12 and Temurin OpenJDK 21.0.6 ([test report](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/use-cases/test-results/USE-CASE-01/2026-09-22-SEBASTIAN-OGEYINGBO.md); [screenshot](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/use-cases/test-results/USE-CASE-01/evidence/sebastian-result-01.png)). This supports external execution of this particular scenario. The report also records Clear-button and Backspace issues; one scenario does not establish broad reliability, security or production readiness.
 
 ### 4.3 Formula check and synthetic provenance demonstration
 
-The published [Use Case 01](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md) documents the truth table for the formula: it is true in 15 of 16 assignments and false only when `A`, `B` and `C` are true and `D` is false. This is a property of the formula under all equally counted truth assignments. It does not verify the real-world propositions assigned to those variables or independently validate TREE’s implementation.
+The published [Use Case 01](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md) documents the truth table for the formula: it is true in 15 of 16 assignments and false only when `A`, `B` and `C` are true and `D` is false. This is a property of the formula under all equally counted truth assignments. It does not verify the real-world propositions assigned to those variables or independently validate TREE’s implementation.
 
 Separately, the project status document links to a SignalLink working set describing a **SYNTHETIC / DEMO ONLY** test and mutation check ([project status and boundary](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/MD/project/PROJECT-STATUS.md); [SignalLink working set](https://github.com/Drewbiee123/Signallink-AI/blob/collaboration-living-docs-2026-09-16/docs/collaboration/README.md)). That description states the test did not invoke the native TREE, OMNIX or Fidacy runtimes and did not demonstrate production interoperability. The digest/mutation result concerns whether a changed record is detected; it does not prove the record’s substantive truth, external causation or authorization.
 
@@ -371,8 +371,8 @@ Suitable support could fund:
 |---|---|---|
 | Original academic work and authorship history | Partly documented | Consolidate dated records and third-party confirmations. |
 | Current source and releases | Publicly available | Record licences and hashes by release. |
-| Baseline external execution | Documented for one scenario; report notes UI defects | [Test report](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/docs/use-cases/test-results/USE-CASE-01/2026-09-22-SEBASTIAN-OGEYINGBO.md); package environment, inputs and output. |
-| Formula truth-table result | Documented for one formula; does not verify input facts or TREE implementation | [Use Case 01](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md); preserve exact artifact and limitations. |
+| Baseline external execution | Documented for one scenario; report notes UI defects | [Test report](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/use-cases/test-results/USE-CASE-01/2026-09-22-SEBASTIAN-OGEYINGBO.md); package environment, inputs and output. |
+| Formula truth-table result | Documented for one formula; does not verify input facts or TREE implementation | [Use Case 01](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md); preserve exact artifact and limitations. |
 | SignalLink provenance demo | Synthetic; no native multi-system runtime integration | [Project status](https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/MD/project/PROJECT-STATUS.md) and linked working set; label every related artifact **SYNTHETIC / DEMO ONLY**. |
 | TREE–OMNIX boundary | Proposed and conceptually defined | Map proposed fields to implemented capabilities; freeze a minimum schema only after review. |
 | Contributor rights | Incomplete | Create ledger and written terms. |
