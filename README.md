@@ -103,7 +103,7 @@ For orientation, see [the propositional quick start](MD/development/PROPOSITIONA
 - [Project status](MD/project/PROJECT-STATUS.md) — current project and collaboration context.
 - [Existing assets](MD/project/EXISTING-ASSETS.md) — inventory of checked-in software and material.
 - [Development roadmap](MD/development/DEVELOPMENT-ROADMAP.md) — prioritized technical work, with confirmed and unconfirmed items separated.
-- [Contributing](CONTRIBUTING.md) — short entry point to the full guide.
+- [Contributing](.github/CONTRIBUTING.md) — short entry point to the full guide.
 - [Origin](docs/ORIGIN-2002.txt) and [licensing notice](docs/LICENCE.txt) — preserve and read before reuse or redistribution.
 - `java/` — Java source; `screenshots/` — application screenshots.
 - `AllSourceCode4UPloadToAI-TreeOfKnowledge-1.0.0.zip` — source bundle supplied with the repository.

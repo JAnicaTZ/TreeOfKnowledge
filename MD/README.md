@@ -1,6 +1,6 @@
 # Documentation index
 
-This index covers the repository’s Markdown documentation, including material retained under `docs/`. Documents are grouped by topic; the root [README](../README.md) is the project landing page, and the short root [CONTRIBUTING](../CONTRIBUTING.md) file points to the full contribution guide.
+This index covers the repository’s Markdown documentation, including material retained under `docs/`. Documents are grouped by topic; the root [README](../README.md) is the project landing page, and the short [`.github/CONTRIBUTING.md`](../.github/CONTRIBUTING.md) file points to the full contribution guide.
 
 ## Project
 
@@ -20,6 +20,7 @@ This index covers the repository’s Markdown documentation, including material 
 
 ## Collaboration
 
+- [Short contribution entry point](../.github/CONTRIBUTING.md)
 - [Full contribution guide](collaboration/CONTRIBUTING.md)
 - [Collaboration principles](collaboration/COLLABORATION-PRINCIPLES.md)
 - [“Misli svatko da je meni lako?”](collaboration/MISLI-SVATKO-DA-JE-MENI-LAKO.md)
