@@ -25,7 +25,7 @@ This index covers the repository’s Markdown documentation, including material 
 - [Collaboration principles](collaboration/COLLABORATION-PRINCIPLES.md)
 - [“Misli svatko da je meni lako?”](collaboration/MISLI-SVATKO-DA-JE-MENI-LAKO.md)
 - [Sanaan technical review](collaboration/SANAAN-TECHNICAL-REVIEW.md)
-- [TREE group chronicle](../docs/collaboration/TREE-GROUP-CHRONICLE.md)
+- [TREE group chronicle](collaboration/TREE-GROUP-CHRONICLE.md)
 
 ## Supporting documentation and records
 

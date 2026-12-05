@@ -8,5 +8,4 @@ This directory contains supporting project records, use cases, collaboration not
 - [Project origin](ORIGIN-2002.txt) and [license](LICENCE.txt)
 - [TREE–OMNIX boundary clarification](TREE-OMNIX-BOUNDARY-CLARIFICATION.md) — proposed, not a native integration
 - [Use cases](use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md) and [collaborator test results](use-cases/test-results/USE-CASE-01/2026-09-22-SEBASTIAN-OGEYINGBO.md)
-- [Collaboration chronicle](collaboration/TREE-GROUP-CHRONICLE.md)
 - [SignalLink review guide](reviews/README.md)
