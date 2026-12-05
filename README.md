@@ -94,7 +94,7 @@ For orientation, see [the propositional quick start](PROPOSITIONAL-QUICK-START.m
 - The propositional minimization variables and native operators are limited to those present in the source.
 - A logic result applies to supplied formulas and premises; TREE does not independently establish external facts, authority, or permission to act.
 - No completed native integration with OMNIX, Fidacy, or SignalLink is claimed.
-- The [SignalLink review archive note](docs/reviews/README.md) records a location only; the named archive is not available in this repository, and its contents are not characterized.
+- The [SignalLink review guide](docs/reviews/README.md) links to the preserved Drew Phillips / SignalLink Protocol LLC package and clearly separates its report-reported tests, manifest verification, and lack of an independent rerun. It remains a separate collaborator material, not a native TREE integration.
 
 ## Repository guide
 
