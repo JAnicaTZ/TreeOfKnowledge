@@ -15,8 +15,8 @@ This index covers the repository’s Markdown documentation, including material 
 - [Preliminary viability and success-probability assessment](development/PRELIMINARY-VIABILITY-AND-SUCCESS-PROBABILITY-ASSESSMENT-1.md) — pointer to the full document retained under `docs/`.
 - [Full preliminary viability and success-probability assessment](../docs/PRELIMINARY-VIABILITY-AND-SUCCESS-PROBABILITY-ASSESSMENT-1.md)
 - [TREE–OMNIX boundary clarification](../docs/TREE-OMNIX-BOUNDARY-CLARIFICATION.md) — proposed architecture, not a native integration.
-- [Use Case 01](../docs/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md)
-- [Use-case test results](../docs/docs/use-cases/test-results/USE-CASE-01/2026-09-22-SEBASTIAN-OGEYINGBO.md)
+- [Use Case 01](../docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md)
+- [Use-case test results](../docs/use-cases/test-results/USE-CASE-01/2026-09-22-SEBASTIAN-OGEYINGBO.md)
 
 ## Collaboration
 
@@ -25,7 +25,7 @@ This index covers the repository’s Markdown documentation, including material 
 - [Collaboration principles](collaboration/COLLABORATION-PRINCIPLES.md)
 - [“Misli svatko da je meni lako?”](collaboration/MISLI-SVATKO-DA-JE-MENI-LAKO.md)
 - [Sanaan technical review](collaboration/SANAAN-TECHNICAL-REVIEW.md)
-- [TREE group chronicle](../docs/docs/collaboration/TREE-GROUP-CHRONICLE.md)
+- [TREE group chronicle](../docs/collaboration/TREE-GROUP-CHRONICLE.md)
 
 ## Supporting documentation and records
 

@@ -178,11 +178,11 @@ Purpose: Examine how TREE may represent and transform a small four-variable prop
 
 Human-readable GitHub page:
 
-https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md
+https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md
 
 Direct raw document for AI processing:
 
-https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/docs/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md
+https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md
 
 The use case is a bounded reasoning example—not proof of the complete real-world narrative.
 
@@ -219,7 +219,7 @@ Purpose: Preserve a curated record of important project decisions, contributions
 
 Human-readable GitHub page:
 
-https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/docs/collaboration/TREE-GROUP-CHRONICLE.md
+https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/collaboration/TREE-GROUP-CHRONICLE.md
 
 Direct raw document for AI processing:
 
@@ -309,8 +309,8 @@ When this document is provided to an AI system, use the following instructions:
    - `docs/ORIGIN-2002.txt`
    - `MD/development/PROPOSITIONAL-QUICK-START.md`
    - `MD/collaboration/MISLI-SVATKO-DA-JE-MENI-LAKO.md`
-   - `docs/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md`
-   - `docs/docs/collaboration/TREE-GROUP-CHRONICLE.md` — supplementary context only
+   - `docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md`
+   - `docs/collaboration/TREE-GROUP-CHRONICLE.md` — supplementary context only
 
 3. After reading the documentation, inspect the linked source-code packages in this order:
 

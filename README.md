@@ -20,7 +20,7 @@ The propositional packages build formula trees and include parsing, normal-form 
 
 ### Independent collaborator material
 
-The repository also preserves written reviews, use-case material, and a recorded use-case result. These are separate documents and evidence, not modules or integrations in the TREE Java runtime. See [the use case](docs/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md) and [the technical review](MD/collaboration/SANAAN-TECHNICAL-REVIEW.md).
+The repository also preserves written reviews, use-case material, and a recorded use-case result. These are separate documents and evidence, not modules or integrations in the TREE Java runtime. See [the use case](docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md) and [the technical review](MD/collaboration/SANAAN-TECHNICAL-REVIEW.md).
 
 ### Proposed integrations
 
