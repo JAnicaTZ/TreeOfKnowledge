@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a reproducible problem in the existing TREE software.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Please report only information you are comfortable making public. Do not include credentials or confidential data."
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and the calculator involved.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the exact formula or input and each action taken.
+      placeholder: "1. Open...\n2. Enter...\n3. Select..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: input
+    id: java-version
+    attributes:
+      label: Java version
+      placeholder: "Output of java -version"
+    validations:
+      required: true
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating system
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output or screenshots
+      description: Paste a stack trace or attach a screenshot if available. Remove private data first.
+    validations:
+      required: false

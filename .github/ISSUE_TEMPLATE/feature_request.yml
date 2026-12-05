@@ -1,0 +1,35 @@
+name: Feature suggestion
+description: Suggest a bounded improvement or new capability.
+title: "[Suggestion]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Suggestions are proposals until implemented and verified. Do not include confidential information."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What need should this address, and who encounters it?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the smallest useful behavior, with an example if possible.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and evidence
+      description: Note alternatives considered, examples, or supporting evidence.
+    validations:
+      required: false
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Compatibility and boundaries
+      description: Mention affected calculators, existing behavior to preserve, and any limits or risks.
+    validations:
+      required: false

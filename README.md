@@ -1,331 +1,107 @@
-# TreeOfKnowledge — Propositional & First-Order Logic Tree Engine
+# Tree of Knowledge (TREE)
 
-**Author:** JAnica Tesla Zrinski
-**Origin:** Java symbolic logic tree engine developed during 2002–2004
-**Academic origin:** University diploma project, PMF Zagreb
-**Current public version:** 1.0.0
+Tree of Knowledge is an inspectable Java logic project for education and experimentation. Its original logic-tree work was developed by JAnica Tesla Zrinski as part of a university diploma project at PMF Zagreb (2002–2004). This repository preserves the author’s source, attribution, origin material, and licensing notice.
 
-Tree of Knowledge is designed for education, formal-logic exploration and explainable symbolic-reasoning experiments.
+## What is in this repository
 
-This repository contains the core Java source code of a symbolic logic engine that builds and transforms explicit logical structures and abstract syntax trees for:
+### Existing TREE software
 
-* propositional logic;
-* first-order logic;
-* normal-form transformations;
-* inspectable symbolic reasoning.
+The checked-in Java source contains three desktop calculator applications:
 
-The focus is on **transparent and inspectable symbolic reasoning—not black-box evaluation**.
+- **First-order logic** — `firstorder.Calc`
+- **SIMPLE propositional tree** — `propositional.Calc`
+- **Propositional minimization** — `propMinimization.Calc`
 
----
+The propositional packages build formula trees and include parsing, normal-form transformations, and minimization code. The applications use Swing interfaces. The source is the authority for current behavior; descriptions of historical or intended behavior elsewhere are not proof that every case works today.
 
-## Current Status
+### Independent collaborator material
 
-**Preserved legacy academic engine under modernization, documentation and independent review.**
+The repository also preserves written reviews, use-case material, and a recorded use-case result. These are separate documents and evidence, not modules or integrations in the TREE Java runtime. See [the use case](docs/docs/use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md) and [the technical review](SANAAN-TECHNICAL-REVIEW.md).
 
-For the current technical, evidence and collaboration boundaries, see:
+### Proposed integrations
 
-* **[Where We Are Now](PROJECT-STATUS.md)**
-* **[What Already Exists](EXISTING-ASSETS.md)**
-* **[3 + 1 Design Principles for Collaborators](COLLABORATION-PRINCIPLES.md)**
-* **[Contributing to Tree of Knowledge](CONTRIBUTING.md)**
+Documents discussing OMNIX, Fidacy, or SignalLink describe proposed boundaries or synthetic examples only. This repository does not establish a native runtime integration, partnership, endorsement, or production deployment. See the [proposed TREE–OMNIX boundary clarification](docs/TREE-OMNIX-BOUNDARY-CLARIFICATION.md) and [project status](PROJECT-STATUS.md).
 
-Current architectural direction:
+## Requirements
 
-> **Reasoning → Admissibility → Bounded Enforcement → Provenance**
+- Java Development Kit (JDK) 21 or newer. The Maven configuration targets Java 21.
+- A graphical desktop environment to run the Swing calculators.
+- Maven is optional for the direct compile-and-run steps below; no third-party Java dependencies are declared.
 
-The documented multi-layer workflow is presently a **synthetic reference architecture**.
+## Compile and run
 
-No completed runtime integration, production deployment or formal multi-party partnership is claimed.
-
----
-
-## 🌳 Official Website
-
-Interactive calculators, runnable demonstrations and explanations:
-
-**[TreeOfKnowledge.eu](https://TreeOfKnowledge.eu)**
-
-This repository contains the Java logic-engine source behind the project.
-
-The website is maintained separately as a static web project.
-
----
-
-## 🔬 How It Works
-
-Tree of Knowledge constructs an explicit **Abstract Syntax Tree (AST)** for a logical formula.
-
-Formulas are recursively decomposed through logical connectives such as:
-
-* `¬` NOT
-* `∧` AND
-* `∨` OR
-
-Using recursive transformations and De Morgan’s laws, supported formulas can be converted into representations including:
-
-* Negation Normal Form (NNF);
-* Disjunctive Normal Form (DNF);
-* Conjunctive Normal Form (CNF);
-* reduced or minimal normal forms where applicable.
-
-Parsing, transformation, evaluation and visualization use related recursive structures so that important reasoning steps can remain visible and inspectable.
-
----
-
-## 🎯 Core Idea
-
-The goal is not only to compute a result.
-
-The goal is to expose the logical structure behind that result through explicit tree transformations.
-
-A formula can become a concrete structure that may be:
-
-* inspected;
-* evaluated;
-* transformed;
-* visualized;
-* compared with another representation.
-
-The intended reasoning pattern is:
-
-> **FACTS → RULES → REASONING → CONCLUSION**
-
-And the most important question remains:
-
-> **WHY?**
-
----
-
-## 🎓 Educational Relevance
-
-Tree of Knowledge originated as a pedagogical project for mathematical logic and computer science.
-
-Its explicit formula and tree representations may help learners explore:
-
-* hierarchical formula structure;
-* connective precedence;
-* quantifier scope and nesting;
-* normalization procedures;
-* recursive parsing and evaluation;
-* relationships among formulas and normal forms.
-
-Logical reasoning becomes a **visible structure**, not merely an abstract or hidden procedure.
-
-Potential educational contexts include:
-
-* mathematical-logic courses;
-* computer-science foundations;
-* recursion teaching;
-* symbolic-reasoning demonstrations;
-* explainable-AI discussions.
-
----
-
-## 🤖 Explainable-AI Relevance
-
-By exposing logical structures and transformation steps, TREE illustrates principles relevant to symbolic and explainable AI:
-
-* visible reasoning paths;
-* declared facts and rules;
-* inspectable transformations;
-* explicit conclusions;
-* source-level transparency.
-
-TREE may serve as an inspectable symbolic-reasoning component or research foundation.
-
-However, logical reasoning alone does not establish that a consequential action is authorized or executable.
-
-The current synthetic architectural discussion therefore preserves separate responsibilities for:
-
-| Layer         | Responsibility                      |
-| ------------- | ----------------------------------- |
-| 🌳 TREE       | Reasoning                           |
-| ⚖️ OMNIX      | Decision admissibility              |
-| 🛡️ Fidacy    | Bounded execution enforcement       |
-| 🔗 SignalLink | Provenance and integrity continuity |
-
-These systems are not claimed to be natively integrated.
-
----
-
-## 📦 Repository Contents
-
-### Java packages
-
-* `java/firstorder` — first-order logic calculator and related classes;
-* `java/propositional` — SIMPLE propositional-tree calculator;
-* `java/propCommon` — shared propositional parsing and formula classes;
-* `java/propMinimization` — propositional minimization and normal forms.
-
-### Additional material
-
-* `docs/ORIGIN-2002.txt` — project-origin information;
-* `docs/LICENCE.txt` — licensing information;
-* `docs/README.md` — supporting documentation;
-* `screenshots/` — application screenshots;
-* `pom.xml` — Maven project configuration;
-* `AllSourceCode4UPloadToAI-TreeOfKnowledge-1.0.0.zip` — complete source bundle for independent inspection.
-
-### Core capabilities represented in the source
-
-* formula parsing;
-* abstract syntax tree construction;
-* propositional logic;
-* first-order logic;
-* normalization transformations;
-* semantic-table-related evaluation and presentation;
-* Swing GUI calculator applications;
-* recursive symbolic algorithms.
-
-### Technical characteristics
-
-* Java source code;
-* no application-framework dependency;
-* recursive algorithms;
-* desktop Swing interfaces;
-* source-level inspectability.
-
----
-
-## ⚙️ Requirements
-
-The current Maven configuration targets:
-
-* **Java 21**
-
-Recommended environment:
-
-* Java 21 LTS, such as Eclipse Temurin;
-* IntelliJ IDEA, VS Code or standard Java command-line tools.
-
-Older Java versions should not be claimed as supported unless the current source and build are tested successfully with those versions.
-
----
-
-## ▶ Running from the Command Line
-
-The repository keeps Java source packages under the `java/` directory.
-
-### Linux or macOS
-
-From the repository root:
-
-```bash
-rm -rf out
-mkdir out
-find java -name "*.java" > sources.txt
-javac -d out @sources.txt
-```
-
-Then launch one of the calculators:
-
-```bash
-java -cp out firstorder.Calc
-```
-
-```bash
-java -cp out propositional.Calc
-```
-
-```bash
-java -cp out propMinimization.Calc
-```
+Run these commands from the repository root.
 
 ### Windows PowerShell
 
-From the repository root:
-
 ```powershell
-Remove-Item out -Recurse -Force -ErrorAction SilentlyContinue
-New-Item -ItemType Directory out
-Get-ChildItem java -Recurse -Filter *.java |
-    ForEach-Object { $_.FullName } |
-    Set-Content sources.txt
-javac -d out '@sources.txt'
+New-Item -ItemType Directory -Force .\out | Out-Null
+$sources = Get-ChildItem .\java -Recurse -Filter *.java |
+    ForEach-Object { '"{0}"' -f $_.FullName.Replace('\', '/') }
+$sources | Set-Content -Encoding ascii .\sources.txt
+javac -d .\out '@sources.txt'
+Remove-Item .\sources.txt
 ```
 
-Then launch one of the calculators:
+Launch one calculator:
 
 ```powershell
+java -cp .\out firstorder.Calc
+java -cp .\out propositional.Calc
+java -cp .\out propMinimization.Calc
+```
+
+### Linux or macOS
+
+```bash
+mkdir -p out
+find java -name '*.java' -print > sources.txt
+javac -d out @sources.txt
+rm sources.txt
+```
+
+Launch one calculator:
+
+```bash
 java -cp out firstorder.Calc
-```
-
-```powershell
 java -cp out propositional.Calc
-```
-
-```powershell
 java -cp out propMinimization.Calc
 ```
 
-The desired `Calc` class may also be launched directly from a Java IDE after configuring `java/` as the source directory.
+These are desktop GUI applications, not command-line formula evaluators. A graphical environment is required to interact with them.
 
----
+## Small propositional example
 
-## 🧪 Verification Boundary
+The shared propositional notation includes negation (`¬`), conjunction (`∧`), disjunction (`∨`), implication (`→`), and equivalence (`↔`) in the parser. For example:
 
-The public source code is available for inspection.
+```text
+¬(P ∧ Q)  ≡  ¬P ∨ ¬Q
+```
 
-That does not automatically prove:
+The minimization code currently defines the propositional variables `P`, `Q`, `R`, and `S`. This is a current implementation limit, not a claim that the logic itself is limited to four propositions. XOR is not listed as a native operator. See the [development roadmap](DEVELOPMENT-ROADMAP.md) for planned work and evidence status.
 
-* production readiness;
-* absence of defects;
-* security certification;
-* regulatory compliance;
-* fitness for consequential decision-making;
-* correctness of externally supplied facts;
-* completed integration with another system.
+For orientation, see [the propositional quick start](PROPOSITIONAL-QUICK-START.md).
 
-Corrections, reproducible tests and carefully bounded improvements are welcome.
+## Known limitations and evidence boundaries
 
----
+- This is a legacy desktop codebase; the repository does not currently provide a service API or a supported headless interface.
+- The source and screenshots do not prove that every documented example or edge case has been tested. Consult the roadmap for the current state of open questions.
+- The propositional minimization variables and native operators are limited to those present in the source.
+- A logic result applies to supplied formulas and premises; TREE does not independently establish external facts, authority, or permission to act.
+- No completed native integration with OMNIX, Fidacy, or SignalLink is claimed.
+- The [SignalLink review archive note](docs/reviews/README.md) records a location only; the named archive is not available in this repository, and its contents are not characterized.
 
-## 🏫 Origin Note
+## Repository guide
 
-The core algorithms originated in academic work developed during a university diploma project at **PMF Zagreb between 2002 and 2004**.
+- [Documentation index](docs/INDEX.md) — curated entry points and evidence boundaries.
+- [Project status](PROJECT-STATUS.md) — current project and collaboration context.
+- [Existing assets](EXISTING-ASSETS.md) — inventory of checked-in software and material.
+- [Development roadmap](DEVELOPMENT-ROADMAP.md) — prioritized technical work, with confirmed and unconfirmed items separated.
+- [Contributing](CONTRIBUTING.md) — how to report and propose changes.
+- [Origin](docs/ORIGIN-2002.txt) and [licensing notice](docs/LICENCE.txt) — preserve and read before reuse or redistribution.
+- `java/` — Java source; `screenshots/` — application screenshots.
+- `AllSourceCode4UPloadToAI-TreeOfKnowledge-1.0.0.zip` — source bundle supplied with the repository.
 
-This repository preserves and modernizes that original logic-tree work for education, technical inspection and explainable symbolic-reasoning experiments.
+## Contributing
 
-See:
-
-* **[Project origin](docs/ORIGIN-2002.txt)**
-* **[Licence](docs/LICENCE.txt)**
-
----
-
-## 🤝 Collaboration
-
-Before proposing a new interface, demonstration or architecture, please read:
-
-* **[3 + 1 Design Principles for Collaborators](COLLABORATION-PRINCIPLES.md)**
-* **[Contribution Guidelines](CONTRIBUTING.md)**
-
-Constructive participation is welcome through:
-
-* GitHub Issues;
-* forks;
-* Pull Requests;
-* reproducible test vectors;
-* documentation corrections;
-* architecture critiques;
-* implementation mapping.
-
-Guiding principles:
-
-🕶️ **MATRIX**
-🧠 **SIMPLE**
-🎮 **INTERESTING**
-🔐 **SAFE**
-
----
-
-## 📬 Contact
-
-For academic evaluation, educational use, technical collaboration or licensing inquiries, please contact the project author through an appropriate written channel.
-
----
-
-# FEED Th© TREE. 🌳
-
-**πJAnica🏂 Tesla⚡ Zrinski⚔️**
-[TreeOfKnowledge.eu](https://TreeOfKnowledge.eu) by **MacroHARD™**
+Focused documentation corrections, reproducible bug reports, and bounded code proposals are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [documentation index](docs/INDEX.md) first. Use the repository’s GitHub Issue templates for bug reports and feature suggestions. Keep proposed architecture distinct from implemented TREE behavior, and preserve the license, original source, and attribution.
