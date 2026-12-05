@@ -1,6 +1,6 @@
 # TREE–OMNIX boundary clarification (proposed)
 
-**Status:** Working note for Ana and Harold to review. It describes a proposed interface and does not claim an implemented TREE–OMNIX integration or native runtime interoperability. See the [preliminary viability assessment](PRELIMINARY-VIABILITY-AND-SUCCESS-PROBABILITY-ASSESSMENT-1.md), especially sections 4.4, 6.1, 11 and 14.
+**Status:** Working note for Ana and Harold to review. It describes a proposed interface and does not claim an implemented TREE–OMNIX integration or native runtime interoperability. See the [preliminary viability assessment](../PRELIMINARY-VIABILITY-AND-SUCCESS-PROBABILITY-ASSESSMENT-1.md), especially sections 4.4, 6.1, 11 and 14.
 
 ## Logical conditions in TREE
 
