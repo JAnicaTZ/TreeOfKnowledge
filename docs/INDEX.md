@@ -20,6 +20,7 @@ Start here for the project’s current scope and evidence boundaries. Source cod
 ## Independent collaborator material
 
 - [Sanaan technical review](../SANAAN-TECHNICAL-REVIEW.md) — independent written analysis, not a TREE runtime component.
+- [SignalLink review package](reviews/README.md) — Drew Phillips / SignalLink Protocol LLC; independent collaborator material with an original ZIP, extracted report, checksum, and evidence boundaries.
 - [TREE group chronicle](docs/collaboration/TREE-GROUP-CHRONICLE.md) — collaboration record.
 - [Use-case test notes](docs/use-cases/test-results/USE-CASE-01/2026-09-22-SEBASTIAN-OGEYINGBO.md) — a separate recorded result, not a software integration.
 
@@ -27,4 +28,3 @@ Start here for the project’s current scope and evidence boundaries. Source cod
 
 - [TREE–OMNIX boundary clarification](TREE-OMNIX-BOUNDARY-CLARIFICATION.md) — merged through [PR #2](https://github.com/JAnicaTZ/TreeOfKnowledge/pull/2), but remains a proposed architecture, not a claim of native integration.
 - [Preliminary viability assessment](PRELIMINARY-VIABILITY-AND-SUCCESS-PROBABILITY-ASSESSMENT-1.md) — a working assessment, not implementation evidence.
-- [SignalLink review archive note](reviews/README.md) — records only the intended location of an unavailable archive; its contents are not described.
