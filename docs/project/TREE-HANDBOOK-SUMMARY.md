@@ -1,6 +1,18 @@
-TREE OF KNOWLEDGE — Handbook Summary and Reading Order
+# TREE OF KNOWLEDGE — Handbook Summary and Reading Order
 
-One Entry Point for Humans and AI
+## Contents
+
+- [One Entry Point for Humans and AI](#one-entry-point-for-humans-and-ai)
+- [Recommended Reading Order](#recommended-reading-order)
+- [Recommended Technical Learning Path](#recommended-technical-learning-path)
+- [Working Project Resources](#working-project-resources)
+- [Source-of-Truth Hierarchy](#source-of-truth-hierarchy)
+- [Minimum AI Review Instructions](#minimum-ai-review-instructions)
+- [Requested AI Output](#requested-ai-output)
+- [Important Boundaries](#important-boundaries)
+- [Shortest Possible Summary](#shortest-possible-summary)
+
+## One Entry Point for Humans and AI
 
 This document is the recommended single entry point for understanding the Tree of Knowledge project.
 
@@ -12,7 +24,7 @@ It provides:
 - a distinction between technical, historical and organizational material; and
 - instructions for AI-assisted review.
 
-Canonical Link to This Index
+### Canonical link to this index
 
 https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/docs/project/TREE-HANDBOOK-SUMMARY.md
 
@@ -22,9 +34,9 @@ An AI system with web access should retrieve the linked raw documents, read them
 
 ---
 
-Recommended Reading Order
+## Recommended Reading Order
 
-1. Project Overview
+### 1. Project overview
 
 README
 
@@ -42,7 +54,7 @@ Treat this document as the principal general project description, but verify det
 
 ---
 
-2. Historical Origin
+### 2. Historical origin
 
 ORIGIN-2002
 
@@ -62,7 +74,7 @@ Do not interpret historical descriptions as proof that every present-day feature
 
 ---
 
-3. First Technical Orientation
+### 3. First technical orientation
 
 SIMPLE Propositional TREE — Quick Start
 
@@ -88,7 +100,7 @@ This document should be read before attempting a broader interpretation of First
 
 ---
 
-4. Founder Responsibilities and Project Organization
+### 4. Founder responsibilities and project organization
 
 🎵 Misli svatko da je meni LAKO! 🎶
 
@@ -119,11 +131,11 @@ The underlying collaboration principle is:
 
 ---
 
-Recommended Technical Learning Path
+## Recommended Technical Learning Path
 
 The recommended learning sequence is:
 
-1. SIMPLE Propositional TREE
+### 1. SIMPLE propositional TREE
 
 Begin with the basic recursive reasoning mechanism and visual tree.
 
@@ -137,7 +149,7 @@ https://github.com/JAnicaTZ/TreeOfKnowledge/tree/main/java%2FpropCommon
 
 ---
 
-2. First-Order Logic
+### 2. First-order logic
 
 Continue with the broader logical system after understanding the SIMPLE propositional mechanism.
 
@@ -145,26 +157,27 @@ Relevant package:
 
 https://github.com/JAnicaTZ/TreeOfKnowledge/tree/main/java%2Ffirstorder
 
-The First-Order Logic calculator is displayed first on the project website for academic visibility, but it is not the recommended first learning step.
+The First-Order Logic application is `firstorder.Calc` in `java/firstorder/`. It is not the recommended first learning step: the suggested learning sequence starts with SIMPLE propositional TREE.
 
 ---
 
-3. Propositional Minimization
+### 3. Propositional minimization
 
 Examine minimization after understanding the original logical transformations.
 
 Relevant package:
 
-https://github.com/JAnicaTZ/TreeOfKnowledge/tree/main/java%2Fminimization
+https://github.com/JAnicaTZ/TreeOfKnowledge/tree/main/java%2FpropMinimization
+
+The minimization application is implemented in `java/propMinimization/`, with `propMinimization.Calc` as the entry class.
 
 In informal MacroHARD™ terminology, this is the search for EKO algorithms: reducing unnecessary logical complexity while preserving the meaning of the formula.
 
 This informal expression must not be interpreted as a claim that the present implementation has been independently proven to be globally optimal in time, memory use or computational complexity.
 
 ---
----
 
-5. First Bounded Use Case
+### 5. First bounded use case
 
 USE CASE 01 — Connected Facts vs. Causation
 
@@ -196,14 +209,7 @@ It does not, by itself:
 - validate the completeness of the selected facts; or
 - replace independent legal, scientific or historical investigation.
 
-The associated four-variable formula can be tested with the third calculator displayed at:
-
-https://TreeOfKnowledge.eu
-
-Select:
-
-PROPOSITIONAL logic — MINIMAL NORMAL FORMS
-→ Download 4 PC & RUN
+The associated four-variable formula belongs to the propositional minimization area. Its checked-in entry point is `java/propMinimization/Calc.java`, with the package entry class `propMinimization.Calc`; verify the formula and test behavior against the current source rather than assuming that a historical website download or display remains available.
 
 Any future test record should identify the exact formula, variable meanings, assumptions, expected output, actual output, execution environment and supporting evidence.
 
@@ -211,7 +217,7 @@ Do not claim that a test result has been formally archived in this repository un
 
 ---
 
-6. Collaboration Chronicle
+### 6. Collaboration chronicle
 
 TREE GROUP CHRONICLE
 
@@ -222,6 +228,8 @@ Human-readable GitHub page:
 https://github.com/JAnicaTZ/TreeOfKnowledge/blob/main/docs/collaboration/TREE-GROUP-CHRONICLE.md
 
 Direct raw document for AI processing:
+
+https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/docs/collaboration/TREE-GROUP-CHRONICLE.md
 
 The Chronicle is supplementary organizational and cultural context.
 
@@ -240,31 +248,33 @@ When the Chronicle conflicts with executable behaviour, source code, current tec
 Humorous entries, superhero titles and MacroHARD™ terminology should be interpreted as voluntary expressions of group culture unless explicitly stated otherwise.
 ---
 
-Working Project Resources
+## Working Project Resources
 
-Project Website and Calculators
+### Project website
 
-https://TreeOfKnowledge.eu
+The separately maintained [TreeOfKnowledge.eu](https://TreeOfKnowledge.eu) is preserved as a project link. The author has reported that it is temporarily unavailable. This report has not established a return date, and availability has not been independently verified here.
 
-The website presently displays:
+Do not assume that the website currently hosts downloads or calculator interfaces. GitHub is the verified starting point for this repository’s source code and documentation.
 
-1. the First-Order Logic calculator;
-2. the SIMPLE Propositional TREE; and
-3. the Propositional Minimization calculator.
+The current source packages are:
 
-The recommended learning order is different:
+- `java/propositional/Calc.java` — `propositional.Calc`;
+- `java/firstorder/Calc.java` — `firstorder.Calc`;
+- `java/propMinimization/Calc.java` — `propMinimization.Calc`.
+
+The recommended learning order is different from any historical or external presentation:
 
 «SIMPLE → FOL → MINIMIZATION»
 
 ---
 
-Main GitHub Repository
+### Main GitHub repository
 
 https://github.com/JAnicaTZ/TreeOfKnowledge
 
 ---
 
-Complete Source-Code Bundle
+### Complete source-code bundle
 
 https://raw.githubusercontent.com/JAnicaTZ/TreeOfKnowledge/main/AllSourceCode4UPloadToAI-TreeOfKnowledge-1.0.0.zip
 
@@ -278,7 +288,7 @@ Use the complete bundle when:
 
 ---
 
-Source-of-Truth Hierarchy
+## Source-of-Truth Hierarchy
 
 When documents, descriptions and implementation details appear inconsistent, use the following priority order:
 
@@ -317,7 +327,7 @@ When this document is provided to an AI system, use the following instructions:
    - `java/propositional`
    - `java/propCommon`
    - `java/firstorder`
-   - `java/minimization`
+   - `java/propMinimization`
 
 Distinguish clearly among:
 
@@ -338,15 +348,15 @@ If evidence is missing or ambiguous, state that explicitly instead of filling th
 
 ---
 
-Requested AI Output
+## Requested AI Output
 
 After processing the handbook and available source code, produce:
 
-A. Executive Summary
+### A. Executive Summary
 
 Explain TREE in plain language for a technically literate reader.
 
-B. Current Technical Map
+### B. Current Technical Map
 
 Classify relevant capabilities as:
 
@@ -355,11 +365,11 @@ Classify relevant capabilities as:
 - ADAPTER REQUIRED
 - NOT IMPLEMENTED
 
-C. Evidence Map
+### C. Evidence Map
 
 For every important claim, identify its supporting document, package, class or executable artifact.
 
-D. Uncertainties and Conflicts
+### D. Uncertainties and Conflicts
 
 List any:
 
@@ -369,7 +379,7 @@ List any:
 - contradictions between documentation and code; or
 - statements that cannot yet be independently verified.
 
-E. Smallest Legitimate Next Step
+### E. Smallest Legitimate Next Step
 
 Recommend one bounded, independently reviewable artifact.
 
@@ -377,7 +387,7 @@ Do not propose an open-ended reconstruction of the entire project.
 
 ---
 
-Important Boundaries
+## Important Boundaries
 
 TREE evaluates logical structure.
 
