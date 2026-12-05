@@ -1,8 +1,10 @@
 # Tree of Knowledge (TREE)
 
-**Small codebase. Deep logical roots. 🌳**
+**Small codebase. Deep logical roots. A clear path to exploration. 🌳**
 
-Originally developed in 2002–2004, Tree of Knowledge makes logical transformations visible through Java calculators and visual trees. Its strength is inspectability: readers can follow how a formula changes, rather than seeing only a final result. Explore the source, examples, documented limitations, and separately attributed collaborator materials through the [documentation index](docs/README.md).
+TREE pairs visual logical transformations with a structured guide to its source, examples, development priorities, and collaborator materials. A dedicated handbook provides a suggested reading order and guidance for human and AI-assisted review, helping readers distinguish implemented features from proposals.
+
+[**Start with the TREE handbook →**](docs/project/TREE-HANDBOOK-SUMMARY.md) · [**Browse all documentation →**](docs/README.md)
 
 ## Official website
 
