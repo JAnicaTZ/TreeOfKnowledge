@@ -2,9 +2,13 @@
 
 **Small codebase. Deep logical roots. A clear path to exploration. 🌳**
 
-TREE pairs visual logical transformations with a structured guide to its source, examples, development priorities, and collaborator materials. A dedicated handbook provides a suggested reading order and guidance for human and AI-assisted review, helping readers distinguish implemented features from proposals.
+### For technical reviewers and AI assistants
 
-[**Start with the TREE handbook →**](docs/project/TREE-HANDBOOK-SUMMARY.md) · [**Browse all documentation →**](docs/README.md)
+Start with the [TREE handbook](docs/project/TREE-HANDBOOK-SUMMARY.md) for a suggested reading order and links to documentation and source code. It distinguishes implemented functionality, proposed development and separately attributed collaborator materials.
+
+Documentation supports AI-assisted inspection; implementation claims should be checked against the source, and test claims against the available evidence.
+
+[**Browse all documentation →**](docs/README.md)
 
 ## Official website
 
