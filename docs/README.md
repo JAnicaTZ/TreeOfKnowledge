@@ -14,7 +14,7 @@ This is the main, topic-organized index for Tree of Knowledge documentation. The
 
 - [Development roadmap](development/DEVELOPMENT-ROADMAP.md) — confirmed source limits and planned or unconfirmed work.
 - [Propositional quick start](development/PROPOSITIONAL-QUICK-START.md) — introduction to the existing propositional calculator.
-- [Preliminary viability and success-probability assessment](development/PRELIMINARY-VIABILITY-AND-SUCCESS-PROBABILITY-ASSESSMENT-1.md) — working assessment and evidence boundaries.
+- [Full preliminary viability and success-probability assessment](development/PRELIMINARY-VIABILITY-AND-SUCCESS-PROBABILITY-ASSESSMENT-1.md) — working assessment and evidence boundaries.
 - [Use Case 01](use-cases/USE-CASE-01-CONNECTED-FACTS-VS-CAUSATION.md) — bounded four-variable propositional experiment.
 - [Use-case test results](use-cases/test-results/USE-CASE-01/2026-09-22-SEBASTIAN-OGEYINGBO.md) — collaborator-recorded test material.
 
