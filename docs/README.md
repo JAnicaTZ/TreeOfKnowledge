@@ -5,6 +5,7 @@ This is the main, topic-organized index for Tree of Knowledge documentation. The
 ## Project
 
 - [Project status](project/PROJECT-STATUS.md) — current technical, evidence, and collaboration boundaries.
+- [TREE at a glance](project/TREE-AT-A-GLANCE.md) — concise overview for potential buyers, partners, and technical reviewers.
 - [Existing assets](project/EXISTING-ASSETS.md) — inventory of the checked-in TREE software and supporting material.
 - [TREE handbook summary](project/TREE-HANDBOOK-SUMMARY.md) — longer reading and review guide.
 - [Documentation overview](INDEX.md) — short route through the `docs/` directory.

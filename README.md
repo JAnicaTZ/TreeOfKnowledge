@@ -10,6 +10,8 @@ Documentation supports AI-assisted inspection; implementation claims should be c
 
 [**Browse all documentation →**](docs/README.md)
 
+[**Read the concise TREE overview →**](docs/project/TREE-AT-A-GLANCE.md)
+
 ## Official website
 
 **[TreeOfKnowledge.eu](https://TreeOfKnowledge.eu)** is maintained separately as a static website. This repository contains the Java source, not the website project.
