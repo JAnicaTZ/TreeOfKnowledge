@@ -32,6 +32,8 @@ A human reader may follow the documents in the order listed below.
 
 An AI system with web access should retrieve the linked raw documents, read them in the specified order and distinguish verified implementation facts from plans, informal terminology and future proposals.
 
+For continuity and business-readiness context, see the [preliminary viability assessment](../development/PRELIMINARY-VIABILITY-AND-SUCCESS-PROBABILITY-ASSESSMENT-1.md). It is a working draft whose estimates are described as uncalibrated.
+
 ---
 
 ## Recommended Reading Order
